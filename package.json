@@ -1,0 +1,14 @@
+{
+  "name": "minglink",
+  "version": "0.1.0",
+  "description": "Free, serverless QR-code networking cards for meetups.",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test",
+    "start": "python3 -m http.server 8000"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
